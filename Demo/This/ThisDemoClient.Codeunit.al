@@ -1,0 +1,11 @@
+namespace GetUse.Academy.Bookstore.Demo.This;
+
+codeunit 50102 "This-Demo Client"
+{
+    procedure ThisClientProcedure(ThisDemoCodeunit: Codeunit "This-Demo")
+    begin
+        Message('In Cleint-CU: %1', ThisDemoCodeunit.GetStateVar());
+        ThisDemoCodeunit.SetStateVar('Level 3');
+        Message('In Cleint-CU: %1', ThisDemoCodeunit.GetStateVar());
+    end;
+}
