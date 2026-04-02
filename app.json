@@ -28,5 +28,9 @@
   "runtime": "16.0",
   "features": [ 
     "NoImplicitWith"],
-  "resourceFolders": ["Demo/Resources/.resources"]
+  "resourceFolders": ["Demo/Resources/.resources"],
+  "source": {
+    "repositoryUrl": "https://github.com/JoergBrugman/Bookstore-2026-04-01.git",
+    "commit": "265c8caf038cd79b634dfb3148c3ec2d310b6dfa"
+  }
 }

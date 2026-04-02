@@ -40,11 +40,11 @@ page 50103 "External File Storage"
         }
         area(Navigation)
         {
-            action(FileBrowser)
+            action(AccountBrowser)
             {
-                Caption = 'File Browser';
+                Caption = 'Account Browser';
                 Image = Process;
-                ToolTip = 'Executes the File Browser action.';
+                ToolTip = 'Executes the Account Browser action.';
                 trigger OnAction()
                 var
                     ExternalFileStorage: Codeunit "External File Storage";
@@ -57,7 +57,7 @@ page 50103 "External File Storage"
         area(Promoted)
         {
             actionref(ExportToFileStorage_Promoted; ExportToFileStorage) { }
-            actionref(FileBrowser_Promoted; FileBrowser) { }
+            actionref(AccountBrowser_Promoted; AccountBrowser) { }
         }
     }
 }

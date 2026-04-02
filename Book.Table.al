@@ -68,6 +68,7 @@ table 50100 Book
             MinValue = 0;
             MaxValue = 100;
             ToolTip = 'Specifies the value of the Author Provision % field.';
+            // AllowInCustomizations = Never;
         }
         field(15; ISBN; Code[20])
         {

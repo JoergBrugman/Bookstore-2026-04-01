@@ -9,4 +9,7 @@ permissionset 50100 "BOOKSTORE, EDIT"
     Permissions =
         table Book = X,
         tabledata Book = RIMD;
+    // ,
+    // table "Customer Class" = X,
+    // tabledata "Customer Class" = RIMD;
 }
